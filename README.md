@@ -181,6 +181,7 @@ filings/                    Court filings, complaints, motions, federal packets
 damages/                    Damages analysis
 correspondence/             Letters, emails, service proof
 evidence/                   Documentary evidence, financial records
+evidence/bluegate-tenancy/  Register of deeds, PACER dockets, charter contract
 wronged/                    Institutions/individuals believed harmed by association
 timeline/                   Chronological event summaries
 foia/                       FOIA requests and responses
