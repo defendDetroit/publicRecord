@@ -17,6 +17,38 @@
     if (el) el.textContent = val;
   }
 
+  // pack 1: string values are -(dict index + 1). rhizo_crypt_core::expand_pack is the law.
+  function expandPack(g) {
+    if (!g || g.pack !== 1 || !Array.isArray(g.dict)) return g;
+    var dict = g.dict;
+    function walk(v) {
+      if (typeof v === 'number' && v < 0 && Math.floor(v) === v) {
+        var idx = -(v + 1);
+        return idx >= 0 && idx < dict.length ? dict[idx] : v;
+      }
+      if (Array.isArray(v)) {
+        var a = new Array(v.length);
+        for (var i = 0; i < v.length; i++) a[i] = walk(v[i]);
+        return a;
+      }
+      if (v && typeof v === 'object') {
+        var o = {};
+        for (var k in v) {
+          if (Object.prototype.hasOwnProperty.call(v, k)) o[k] = walk(v[k]);
+        }
+        return o;
+      }
+      return v;
+    }
+    var out = {};
+    for (var key in g) {
+      if (!Object.prototype.hasOwnProperty.call(g, key)) continue;
+      if (key === 'pack' || key === 'dict') continue;
+      out[key] = walk(g[key]);
+    }
+    return out;
+  }
+
   function loadGraph() {
     var url = '/graph.json';
     var xhr = new XMLHttpRequest();
@@ -25,7 +57,7 @@
       if (xhr.readyState !== 4) return;
       if (xhr.status !== 200) return;
       try {
-        var g = JSON.parse(xhr.responseText);
+        var g = expandPack(JSON.parse(xhr.responseText));
         processGraph(g);
       } catch (e) {
         console.warn('[squirrel] Could not parse graph.json:', e);
