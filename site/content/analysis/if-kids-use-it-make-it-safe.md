@@ -138,6 +138,6 @@ If kids use it, we make it SAFE. Full stop.
 
 ---
 
-*Clone the evidence: `git clone https://git.primals.eco/publicRecord/detroit.git`*
+*Clone the evidence: `git clone https://github.com/defendDetroit/publicRecord.git`*
 
 *Full platform analysis in the graph: 11,001+ nodes, every platform classified*

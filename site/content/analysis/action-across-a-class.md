@@ -170,7 +170,7 @@ If you are:
 - A **law student** at MSU, Wayne State, U of M — these templates are real legal documents. Cite them. Improve them. File your own.
 - A **parent** getting robocalls — file the TCPA claim. $500 per call. Small claims court.
 - A **journalist** — this strategy is a story. Mass individual litigation vs class action. The template is the weapon.
-- A **developer** — the templates are in a [git repository](https://git.primals.eco/publicRecord/detroit). Fork them. Improve them. Build a generator. **Extra credit.**
+- A **developer** — the templates are in a [git repository](https://github.com/defendDetroit/publicRecord). Fork them. Improve them. Build a generator. **Extra credit.**
 
 ---
 
@@ -203,6 +203,6 @@ The robocaller ceases.
 
 *Templates: [DraftKings C&D](/analysis/cease-and-desist-draftkings/) · [Robocallers C&D](/analysis/cease-and-desist-robocalls/) · [LinkedIn C&D](/analysis/cease-and-desist-linkedin/)*
 
-*Source: [git.primals.eco/publicRecord/detroit](https://git.primals.eco/publicRecord/detroit) — clone the repo, verify everything, fork the templates.*
+*Source: [github.com/defendDetroit/publicRecord](https://github.com/defendDetroit/publicRecord) — clone the repo, verify everything, fork the templates.*
 
 *License: [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — use it, share it, improve it, keep it open.*

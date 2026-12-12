@@ -134,4 +134,4 @@ Source: {{ source(key="mdoc_otis", query="MDOC #443789") }}, {{ source(key="icha
 
 ---
 
-*All dates sourced from public records as cited. Full documentation in the [git repository](https://git.primals.eco/publicRecord/detroit).*
+*All dates sourced from public records as cited. Full documentation in the [git repository](https://github.com/defendDetroit/publicRecord).*

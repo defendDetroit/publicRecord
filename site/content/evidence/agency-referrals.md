@@ -131,4 +131,4 @@ The evidence is the same evidence on this website. If an agency wants to verify 
 
 ---
 
-*All referral submissions preserved in the [evidence repository](https://git.primals.eco/publicRecord/detroit).*
+*All referral submissions preserved in the [evidence repository](https://github.com/defendDetroit/publicRecord).*

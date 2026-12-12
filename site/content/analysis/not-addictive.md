@@ -259,7 +259,7 @@ If we used the same techniques to make people read about charter school fraud, w
 
 So we prove it. Not with claims — with negative evidence. The 47 dark patterns are absent. The 0 cookies are counted. The 0 tracking pixels are verified. The 0 re-engagement hooks are documented in the source code anyone can audit.
 
-The source is at [git.primals.eco](https://git.primals.eco/publicRecord/detroit) and [GitHub](https://github.com/defendDetroit/publicRecord). Clone it. `grep` it. Audit every template, every script, every stylesheet. You will find:
+The source is at [git.primals.eco](https://github.com/defendDetroit/publicRecord) and [GitHub](https://github.com/defendDetroit/publicRecord). Clone it. `grep` it. Audit every template, every script, every stylesheet. You will find:
 
 ```
 $ grep -r "cookie\|pixel\|tracking\|gtag\|fbq\|analytics" templates/ static/

@@ -1,13 +1,32 @@
 +++
-title = "For Voters — November 3, 2026"
-description = "Judge Cylenthia Miller is on the Wayne County 3rd Circuit ballot November 3, 2026. She is Board Chair of a foundation linked to a convicted felon running charter schools. Here are the public records."
+title = "For Voters — November 3, 2026 (historical + status)"
+description = "Historical pre-election voter information (published 2026-10-05) on Judge Cylenthia Miller and documented public-record connections. Election day: 2026-11-03. Current status: re-elected (certified)."
 weight = 18
 date = 2026-10-05
+updated = 2026-12-12
 
 [extra]
-keywords = "Keep Judge Miller 2026, Wayne County 3rd Circuit election 2026, Cylenthia Miller charter school, vote Wayne County judges November 2026, judicial election Detroit 2026, judge connections charter school fraud, Wayne County ballot judges Brian Banks"+++
+keywords = "Keep Judge Miller 2026, Wayne County 3rd Circuit election 2026, Cylenthia Miller charter school, vote Wayne County judges November 2026, judicial election Detroit 2026, judge connections charter school fraud, Wayne County ballot judges Brian Banks, election results 2026 certified"
+status = "post-election-update"
+event_date = "2026-11-03"
+publication_date = "2026-10-05"
++++
 
-## The Election
+## Status (as of 2026-12-12)
+
+| Field | Value |
+|-------|-------|
+| **Publication date** | 2026-10-05 (pre-election voter information) |
+| **Event date** | 2026-11-03 — Wayne County 3rd Circuit Court (vote for 16) |
+| **Current status** | **Cylenthia LaToye Miller was re-elected.** Michigan Board of State Canvassers certified the Nov 3, 2026 general election on **2026-11-23**. |
+| **Authoritative sources** | [Ballotpedia — Cylenthia LaToye Miller](https://ballotpedia.org/Cylenthia_LaToye_Miller) · [Michigan election results](https://mi.gov/electionresults) · Michigan Board of State Canvassers certification (2026-11-23) |
+| **This page's role** | Preserves the historical pre-election article below. Documented connections remain for public verification. **Graph proximity is not evidence of wrongdoing.** |
+
+> **Historical publication preserved below.** The following sections are the original 2026-10-05 voter-information text, kept intact for audit continuity. Tense remains prospective because that is how the page was published before Election Day.
+
+---
+
+## The Election *(historical publication — 2026-10-05)*
 
 **Judge Cylenthia LaToye Miller** — Wayne County 3rd Circuit Court — is on the ballot **November 3, 2026**. Her campaign slogan is "Keep Judge Miller."
 

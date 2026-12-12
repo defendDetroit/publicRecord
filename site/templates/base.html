@@ -132,7 +132,7 @@ Attribution: ecoPrimals (C) 2024-2026 — ORCID 0009-0004-2141-0321
         "programmingLanguage": "Markdown",
         "description": "Git-signed, timestamped public evidence repository for Detroit charter school racketeering investigation",
         "sameAs": [
-          "https://git.primals.eco/publicRecord/detroit",
+          "https://github.com/defendDetroit/publicRecord",
           "https://github.com/defendDetroit/publicRecord"
         ]
       }
@@ -270,11 +270,13 @@ Attribution: ecoPrimals (C) 2024-2026 — ORCID 0009-0004-2141-0321
 
       <div class="footer-bottom">
         <p>
-          Source: <a href="{{ config.extra.repo_url }}">git.primals.eco/publicRecord/detroit</a> —
+          Source: <a href="{{ config.extra.repo_url }}">github.com/defendDetroit/publicRecord</a> —
           clone the repo, verify everything.
           <br>Certified: {{ now() | date(format='%Y-%m-%d') }} |
           <a href="{{ get_url(path='@/validate/_index.md') }}">Verify</a> |
-          <a href="{{ config.extra.repo_url }}/src/branch/main/content-manifest.toml">BLAKE3 Manifest</a>
+          <a href="{{ get_url(path='content-manifest.toml') }}">BLAKE3 Manifest</a> ·
+          <a href="{{ get_url(path='CITATION.cff') }}">CITATION.cff</a> ·
+          <a href="https://raw.githubusercontent.com/defendDetroit/publicRecord/main/content-manifest.toml">raw</a>
         </p>
         {% block commit_info %}{% endblock commit_info %}
         <p class="footer-license">

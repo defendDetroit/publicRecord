@@ -26,7 +26,7 @@ public education dollars.
 
 ## How This Site Works
 
-This site is generated from a [git repository](https://git.primals.eco/publicRecord/detroit).
+This site is generated from a [git repository](https://github.com/defendDetroit/publicRecord).
 Every document added to the repo triggers an automatic rebuild. Every commit
 is timestamped and hashed. If you clone the repo, you have the complete
 evidence package with full provenance.
@@ -63,7 +63,7 @@ Register of Deeds documents, and federal court dockets. The investigation is
 reproducible. The evidence is cloneable. The corrections are public.
 
 If any of it is wrong, [tell us](/contact/) — truth matters more than being right.
-And the [correction history](https://git.primals.eco/publicRecord/detroit)
+And the [correction history](https://github.com/defendDetroit/publicRecord)
 becomes part of the public record, because
 [discovery is local](https://sporeprint.primals.eco/philosophy/discovery-is-local/)
 but the substrate — the facts themselves — belongs to everyone.

@@ -160,4 +160,4 @@ Banks controls **9+ entities**, all registered to the same residential address i
 
 ---
 
-*All sources are public records. Full documentation in the [git repository](https://git.primals.eco/publicRecord/detroit).*
+*All sources are public records. Full documentation in the [git repository](https://github.com/defendDetroit/publicRecord).*

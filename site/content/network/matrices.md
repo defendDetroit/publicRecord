@@ -165,4 +165,4 @@ plot(g, vertex.label = V(g)$name, vertex.size = degree(g) * 3)
 
 ---
 
-*All data derived from public records. Graph data is CC-BY-SA-4.0. Clone the [repository](https://git.primals.eco/publicRecord/detroit) for the full evidence package.*
+*All data derived from public records. Graph data is CC-BY-SA-4.0. Clone the [repository](https://github.com/defendDetroit/publicRecord) for the full evidence package.*

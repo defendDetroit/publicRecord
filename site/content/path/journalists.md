@@ -79,7 +79,7 @@ This investigation has been independently confirmed by multiple outlets:
 
 Every page is BLAKE3-hashed. The repository is git-signed. Three independent surfaces carry this evidence:
 - **detroit.primals.eco** (live site)
-- **[git.primals.eco/publicRecord/detroit](https://git.primals.eco/publicRecord/detroit)** (sovereign repository)
+- **[github.com/defendDetroit/publicRecord](https://github.com/defendDetroit/publicRecord)** (sovereign repository)
 - **[GitHub mirror](https://github.com/defendDetroit/publicRecord)** (public mirror)
 
 → **[Full evidence library](/evidence/)** · **[Verify Everything](/validate/)**

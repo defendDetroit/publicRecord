@@ -71,4 +71,4 @@ OFA Michigan (501c4) ──────── Holland (officer) ─── dark m
 
 ---
 
-*All sources are public records. Full documentation in the [git repository](https://git.primals.eco/publicRecord/detroit).*
+*All sources are public records. Full documentation in the [git repository](https://github.com/defendDetroit/publicRecord).*

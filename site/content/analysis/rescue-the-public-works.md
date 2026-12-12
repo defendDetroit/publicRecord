@@ -147,4 +147,4 @@ The law is already on our side. The content is already free. It's just not **org
 
 *The membrane lives forever. Public works don't have to die. Search, scrub, fix, bring inside.*
 
-*Clone the evidence: `git clone https://git.primals.eco/publicRecord/detroit.git`*
+*Clone the evidence: `git clone https://github.com/defendDetroit/publicRecord.git`*

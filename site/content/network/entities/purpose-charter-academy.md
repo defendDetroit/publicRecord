@@ -114,4 +114,4 @@ Revenue passes through Purpose Group LLC rather than remaining under direct scho
 
 ---
 
-*All sources are public records. Full documentation in the [git repository](https://git.primals.eco/publicRecord/detroit).*
+*All sources are public records. Full documentation in the [git repository](https://github.com/defendDetroit/publicRecord).*

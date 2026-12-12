@@ -56,7 +56,7 @@ You are not alone. Contact me at
 ## For Journalists
 
 The complete evidence package is available in the
-[git repository](https://git.primals.eco/publicRecord/detroit). Clone it.
+[git repository](https://github.com/defendDetroit/publicRecord). Clone it.
 Everything is sourced from public records. No FOIA required.
 
 ## For Attorneys
@@ -79,7 +79,7 @@ to carry — contact me.
   connection sourced to public records
 - This site — 200+ pages of documented public record analysis with corrections
   policy and epistemic grammar
-- A [git repository](https://git.primals.eco/publicRecord/detroit) you can
+- A [git repository](https://github.com/defendDetroit/publicRecord) you can
   clone and verify independently
 - A damages framework with novel claims including forced deanonymization of a
   scientific computing identity

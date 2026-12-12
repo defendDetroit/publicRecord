@@ -190,7 +190,7 @@ beyond the legal minimum:
 5. **We invite response.** Every named person or organization is welcome to
    respond. Responses will be published in full alongside the relevant content.
 
-6. **The full record is public.** The [git repository](https://git.primals.eco/publicRecord/detroit)
+6. **The full record is public.** The [git repository](https://github.com/defendDetroit/publicRecord)
    preserves the complete history of every publication, correction, and
    update. The correction history is part of the public record.
 

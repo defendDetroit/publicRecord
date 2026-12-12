@@ -191,4 +191,4 @@ The following independent journalists and organizations have published on the sa
 
 ---
 
-*All documents available in the [git repository](https://git.primals.eco/publicRecord/detroit). Clone to preserve the evidence chain.*
+*All documents available in the [git repository](https://github.com/defendDetroit/publicRecord). Clone to preserve the evidence chain.*

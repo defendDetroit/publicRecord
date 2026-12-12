@@ -441,7 +441,7 @@ The graph doesn't just describe the systems. The graph IS a system. Its topology
 ## Verify Everything
 
 ```bash
-git clone https://git.primals.eco/publicRecord/detroit.git
+git clone https://github.com/defendDetroit/publicRecord.git
 cargo test
 ```
 

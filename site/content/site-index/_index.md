@@ -51,7 +51,7 @@ Complete index of every page on this site. Use this page to find any person, ent
 
 ### Network — Graph Data
 - [Network Matrices](/network/matrices/) — Adjacency matrices: boards, courts, money flows, family, conflicts
-- [graph.json](/graph.json) — Machine-readable graph: 37 nodes, 57 typed edges (JSON)
+- [graph.json](/graph.json) — Full packed graph (live counts in file; see [graph-scope.json](/graph-scope.json) for namespace notes). Historical typed mini-export was 37 nodes / 57 edges — a filtered slice, not the full pack.
 - [graph.csv](/graph.csv) — Edge list for analysts (CSV)
 
 ### Analysis

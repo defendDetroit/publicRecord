@@ -134,7 +134,7 @@ We see you fighting for kids. Now come fight with us.
 
 ---
 
-*Clone the evidence: `git clone https://git.primals.eco/publicRecord/detroit.git`*
+*Clone the evidence: `git clone https://github.com/defendDetroit/publicRecord.git`*
 
 *Walk the case: [clutch.primals.eco/cases/detroit](https://clutch.primals.eco/cases/detroit/)*
 

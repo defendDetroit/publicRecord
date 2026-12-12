@@ -11,13 +11,13 @@ available databases. Every page is cryptographically hashed. Here's how.
 
 ## Verify the Site Itself — BLAKE3 Hashes
 
-Every page in this site is recorded in [`content-manifest.toml`](https://git.primals.eco/publicRecord/detroit/src/branch/main/content-manifest.toml) with a BLAKE3 hash. A `root_hash` covers the entire content tree — one hash to verify 30+ evidence pages have not been altered.
+Every page in this site is recorded in [`content-manifest.toml`](/content-manifest.toml) with a BLAKE3 hash. A `root_hash` covers the entire content tree — one hash to verify 30+ evidence pages have not been altered.
 
 **To verify any page:**
 
 ```bash
 # Clone the repository
-git clone https://git.primals.eco/publicRecord/detroit.git
+git clone https://github.com/defendDetroit/publicRecord.git
 cd detroit
 
 # Verify a specific file
@@ -35,7 +35,7 @@ This evidence exists in three places no single entity controls:
 | Surface | URL | What it contains |
 |---------|-----|-----------------|
 | **Live site** | [detroit.primals.eco](https://detroit.primals.eco) | Rendered HTML, visualizations, evidence PDFs |
-| **Sovereign git** | [git.primals.eco](https://git.primals.eco/publicRecord/detroit) | Full history, signed commits, BLAKE3 manifest |
+| **Public git (interim)** | [github.com/defendDetroit/publicRecord](https://github.com/defendDetroit/publicRecord) | Full history, signed commits, BLAKE3 manifest |
 | **GitHub mirror** | [github.com/defendDetroit](https://github.com/defendDetroit/publicRecord) | Independent copy on Microsoft infrastructure |
 
 If any one surface goes down, the evidence survives on the others.

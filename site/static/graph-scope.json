@@ -1,0 +1,25 @@
+{
+  "asOf": "2026-12-12",
+  "note": "Public graph.json is the full Clutch/investigation pack — not a Detroit-only subgraph. Counts differ across pages because they describe different scopes.",
+  "scopes": [
+    {
+      "id": "pack-full",
+      "path": "/graph.json",
+      "description": "Full packed graph served on detroit.primals.eco (materialized from Git LFS).",
+      "observed": {"nodes": 12816, "edges": 113551}
+    },
+    {
+      "id": "site-index-typed-mini",
+      "path": "/site-index/",
+      "description": "Site-index prose historically labeled a small typed export as 37 nodes / 57 edges — a filtered investigation slice, not the full pack.",
+      "observed": {"nodes": 37, "edges": 57}
+    },
+    {
+      "id": "nav-force-layout",
+      "path": "/network/",
+      "description": "Navigation copy historically cited ~10,677 nodes for the interactive force layout era; live pack counts may differ after later ingestion.",
+      "observed": {"nodes": 10677}
+    }
+  ],
+  "law": "Graph proximity is not evidence of wrongdoing. Do not infer misconduct from adjacency."
+}

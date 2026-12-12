@@ -69,4 +69,4 @@ Schools report **$0 in staff salaries** because employees are technically on Pur
 
 ---
 
-*All sources are public records. Full documentation in the [git repository](https://git.primals.eco/publicRecord/detroit).*
+*All sources are public records. Full documentation in the [git repository](https://github.com/defendDetroit/publicRecord).*

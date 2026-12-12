@@ -99,7 +99,7 @@ In five minutes, the membrane recorded:
 curl https://signal.primals.eco/negentropy.json
 
 # Clone the full evidence repo (92 MB)
-git clone https://git.primals.eco/publicRecord/detroit.git
+git clone https://github.com/defendDetroit/publicRecord.git
 
 # Pull the graph (11,013 nodes)
 curl https://detroit.primals.eco/graph.json -o graph.json

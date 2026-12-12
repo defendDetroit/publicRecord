@@ -132,7 +132,7 @@ Statutory maximum for willful copyright infringement: **$150,000 per work.**
 **For the evidence (fleet, lawyers, press, agencies):**
 - [defenddetroit.github.io/publicRecord](https://defenddetroit.github.io/publicRecord) — GitHub Pages
 - [github.com/defendDetroit/publicRecord](https://github.com/defendDetroit/publicRecord) — clone the repo
-- [git.primals.eco](https://git.primals.eco/publicRecord/detroit) — sovereign mirror (Forgejo)
+- [git.primals.eco](https://github.com/defendDetroit/publicRecord) — sovereign mirror (Forgejo)
 
 **For the community (humans, gamers, the curious):**
 - Discord: `.tamison` (ID: 238120779496030209)

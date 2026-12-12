@@ -168,4 +168,4 @@ Government agencies that respond promptly, completely, and professionally to FOI
 
 ---
 
-*Every FOIA request and response is preserved in the [evidence repository](https://git.primals.eco/publicRecord/detroit). Responses will be posted as received.*
+*Every FOIA request and response is preserved in the [evidence repository](https://github.com/defendDetroit/publicRecord). Responses will be posted as received.*

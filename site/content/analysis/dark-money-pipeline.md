@@ -282,7 +282,7 @@ Every claim in this analysis is sourced to:
 - **Detroit OIG** debarment records and investigative reports
 - **Federal court records** (PACER, CourtListener)
 
-The data is in the [git repository](https://git.primals.eco/publicRecord/detroit).
+The data is in the [git repository](https://github.com/defendDetroit/publicRecord).
 Clone it. Verify it. Every source is cited.
 
 ---

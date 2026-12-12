@@ -106,7 +106,7 @@ This research is formally citable via [CITATION.cff]({{ config.extra.repo_url }}
 
 The evidence repository is maintained at three independent locations:
 - [detroit.primals.eco](https://detroit.primals.eco) (live site)
-- [git.primals.eco/publicRecord/detroit](https://git.primals.eco/publicRecord/detroit) (sovereign)
+- [github.com/defendDetroit/publicRecord](https://github.com/defendDetroit/publicRecord) (sovereign)
 - [github.com/defendDetroit/publicRecord](https://github.com/defendDetroit/publicRecord) (mirror)
 
 Every page is BLAKE3-hashed in [content-manifest.toml]({{ config.extra.repo_url }}/src/branch/main/content-manifest.toml).
