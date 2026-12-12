@@ -1,3 +1,7 @@
++++
+title = "index"
++++
+
 #  index
 
 Bound book. Each page is at most 1000 lines.
